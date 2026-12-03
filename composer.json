@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/mugo_memcache",
+    "description": "Proof of Concept: stores cache-blocks and content cache in memcache Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/mugo_memcache",
+    "authors": [
+        {
+            "name": "mugoweb",
+            "homepage": "https://github.com/mugoweb",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/mugo_memcache/issues",
+        "source": "https://github.com/se7enxweb/mugo_memcache"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "community" },
+        "installer-name": "mugo_memcache",
+        "exponential-extension-name": "mugo_memcache",
+        "ezpublish-legacy-extension-name": "mugo_memcache"
+    }
+}
